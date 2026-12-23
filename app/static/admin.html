@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SmartAssist Admin</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="shell admin-shell"><header class="topbar"><div class="brand-mark">S</div><div><h1>SmartAssist Admin</h1><p>Knowledge and conversation management</p></div><a class="admin-link" href="/">Chat</a></header>
+<section class="admin-card"><h2>Admin access</h2><p>Enter the ADMIN_TOKEN value from your .env file.</p><input id="token" type="password" placeholder="Admin token"><button id="load">Load dashboard</button><p id="status" class="status"></p></section>
+<section class="admin-card"><h2>Add a knowledge-base article</h2><form id="article-form" class="admin-form"><input id="category" placeholder="Category (e.g. account)" required><input id="filename" placeholder="Filename (e.g. new_faq.md)" required><input id="title" placeholder="Article title" required><textarea id="content" rows="5" placeholder="Write the answer/article content…" required></textarea><button type="submit">Save article</button></form></section>
+<section class="admin-card"><h2>Knowledge articles</h2><div id="articles">Sign in to load articles.</div></section>
+<section class="admin-card"><h2>Recent conversations and escalations</h2><div id="conversations">Sign in to load records.</div></section>
+</div><script src="/static/admin.js"></script></body></html>

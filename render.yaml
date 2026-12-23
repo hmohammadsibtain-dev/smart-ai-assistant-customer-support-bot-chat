@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: smartassist-chatbot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_PROVIDER
+        value: none
+      - key: ADMIN_TOKEN
+        generateValue: true

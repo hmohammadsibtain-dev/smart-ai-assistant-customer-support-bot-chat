@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartAssist | Customer Support</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar"><div class="brand-mark">S</div><div><h1>SmartAssist</h1><p>AI-powered customer support</p></div><a class="admin-link" href="/admin">Admin</a></header>
+  <main class="chat-card">
+    <div class="welcome"><span class="online-dot"></span><div><strong>SmartAssist Support</strong><small>Usually replies in a few seconds</small></div></div>
+    <section id="messages" class="messages" aria-live="polite">
+      <div class="bubble bot">Hello! I'm SmartAssist. How can I help you today?</div>
+    </section>
+    <div id="typing" class="typing hidden">SmartAssist is typing…</div>
+    <form id="chat-form" class="composer"><input id="message" autocomplete="off" placeholder="Type your question…" maxlength="4000" required><button id="send" type="submit">Send</button></form>
+    <div class="chat-foot">Please do not share passwords, OTPs, or sensitive personal information.</div>
+  </main>
+  <footer>SmartAssist · Knowledge-powered support assistant</footer>
+</div>
+<script src="/static/chat.js"></script>
+</body></html>
